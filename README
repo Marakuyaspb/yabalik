@@ -1,0 +1,5 @@
+// Запуск
+
+docker build -t balikche_db_img .
+
+docker run --name pg_balikche -p 5432:5432 balikche_db_img
